@@ -17,8 +17,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  NETBIRD0: '0.84.1'
-  NETBIRD_DASHBOARD: 'v2.100.0'
+  NETBIRD0: '0.85.0'
+  NETBIRD_DASHBOARD: 'v2.101.0'
 
 jobs:
   setup:
