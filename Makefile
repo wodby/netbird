@@ -3,7 +3,7 @@
 include base-images.mk
 
 NETBIRD_VER ?= 0.85.1
-NETBIRD_DASHBOARD_VER ?= v2.101.0
+NETBIRD_DASHBOARD_VER ?= v2.102.1
 NETBIRD_VER_MINOR = $(shell echo "${NETBIRD_VER}" | grep -oE '^[0-9]+\.[0-9]+')
 
 TAG ?= $(NETBIRD_VER_MINOR)

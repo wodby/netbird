@@ -18,7 +18,7 @@ concurrency:
 
 env:
   NETBIRD0: '0.85.1'
-  NETBIRD_DASHBOARD: 'v2.101.0'
+  NETBIRD_DASHBOARD: 'v2.102.1'
 
 jobs:
   setup:
